@@ -16,7 +16,7 @@ npm install -g @anthropic-ai/claude-code
 Feche e abra o PowerShell, depois baixe o projeto e instale as dependências:
 
 ```powershell
-git clone https://github.com/<usuario>/Skilll-Edit-Arthur.git
+git clone https://github.com/MelloNickolas/Skilll-Edit-Arthur.git
 cd Skilll-Edit-Arthur
 pip install -r scripts/requirements.txt
 cd editor
