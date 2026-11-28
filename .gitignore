@@ -1,0 +1,13 @@
+# Materiais pesados ficam so no PC (mantem a estrutura de pastas)
+materiais/**
+!materiais/**/
+!materiais/**/.gitkeep
+
+# Saida e arquivos gerados
+saida/*
+!saida/.gitkeep
+editor/public/*
+!editor/public/.gitkeep
+editor/node_modules/
+.venv/
+__pycache__/
